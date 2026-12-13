@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars (which is gitignored) and fill in real values.
+# NEVER commit terraform.tfvars to Git.
+
+aws_region  = "us-east-1"
+environment = "demo"
+
+# Amazon MQ RabbitMQ credentials (min 12 characters; avoid commas, colons, '=')
+rabbitmq_username = "<CHANGE_ME_MQ_USERNAME>"
+rabbitmq_password = "<CHANGE_ME_MQ_STRONG_PASSWORD_12_CHARS>"
+
+# Shared JWT secret (generate a long random string)
+jwt_secret = "<CHANGE_ME_STRONG_JWT_SECRET>"
+
+# MongoDB Atlas M0 connection strings (separate database names per service)
+mongo_url_user    = "mongodb+srv://<DB_USER>:<DB_PASSWORD>@<CLUSTER_HOST>/uber_user?retryWrites=true&w=majority"
+mongo_url_captain = "mongodb+srv://<DB_USER>:<DB_PASSWORD>@<CLUSTER_HOST>/uber_captain?retryWrites=true&w=majority"
+mongo_url_ride    = "mongodb+srv://<DB_USER>:<DB_PASSWORD>@<CLUSTER_HOST>/uber_ride?retryWrites=true&w=majority"
